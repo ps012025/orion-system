@@ -73,6 +73,10 @@ steps:
         "orion-news-fetcher")
           SERVICE_ACCOUNT="orion-news-fetcher-sa@project-orion-admins.iam.gserviceaccount.com"
           ;;
+        "orion-portfolio-reporter")
+          # Daily ntfy portfolio report (project-orion-admins)
+          SERVICE_ACCOUNT="orion-service-account@project-orion-admins.iam.gserviceaccount.com"
+          ;;
         # Add more specific service account mappings here if needed
       esac
 
